@@ -115,4 +115,4 @@ WinCC und TIA Portal sind Marken ihrer jeweiligen Inhaber. Dieses Projekt ist ei
 
 ---
 
-<sub>Entwickelt von **Paul-Rafael Hasan-Man**</sub>
+<sub>Entwickelt von **Paul-Rafael Hasan-Man** · [paul-rafael.com](https://paul-rafael.com)</sub>
